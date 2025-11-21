@@ -1,0 +1,30 @@
+@import "~slick-carousel/slick/slick.css";
+@import "~slick-carousel/slick/slick-theme.css";
+
+html, body, #root {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+    overflow-x: hidden;
+    background: #181818; /* или твой цвет */
+  }
+  
+  *,
+  *::before,
+  *::after {
+    box-sizing: inherit;
+  }
+  
+  input, button {
+    font-family: inherit;
+  }
+  ::-webkit-scrollbar {
+    width: 7px;
+    background: #222;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #ff2d55;
+    border-radius: 4px;
+  }
+  
